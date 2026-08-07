@@ -1,0 +1,17 @@
+%s 10
+%hJUEGO
+Dispara fresas al Hermano Mayor para ganar puntos
+Si fallas una fresa, pierdes un punto
+Si el Hermano Mayor llega al fondo de la pantalla, pierdes un punto
+Si el Hermano Mayor te toca, pierdes diez puntos
+Los puntos actúan como vidas: si bajas de 0, mueres
+La puntuación final es la máxima cantidad de puntos que hayas tenido en la partida + los segundos que hayas sobrevivido
+%s 16
+%h
+%hCONTROLES
+Espacio (en partida) -> Disparar fresa
+A (en partida) -> Moverse hacia la izquierda
+D (en partida) -> Moverse hacia la derecha
+R (al morir) -> Reiniciar partida
+Escape -> Volver al menú principal
+%h
